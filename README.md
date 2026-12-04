@@ -13,5 +13,7 @@ Your clips stay on your device while you edit. No installation, no sign-up, and 
 - [Website](https://inqik.com/)
 - [Editing guides](https://inqik.com/learn/)
 - [YouTube](https://www.youtube.com/@InQik)
-- [X](https://x.com/InQikHQ)
+- [X](https://x.com/InQikEditor)
+- - [Facebook](https://www.facebook.com/InQik)
+- [Instagram](https://www.instagram.com/InQikEditor)
 - [LinkedIn](https://www.linkedin.com/company/inqik)
